@@ -16,7 +16,7 @@ A Tier 1 analyst escalated an alert highlighting thousands of rapid file modific
 ### 2. Telemetry and Evidence Gathering
 To investigate the root cause, host-level telemetry streams (Sysmon logs and Window Security events) were queried via the SIEM platform.
 
-* **Sysmon Log: Initial Volume Write**
+**Sysmon Log: Initial Volume Write**
 
 * **Log Source:** Host Sysmon Event Logs
 * **Timestamp:** 2026-11-08 19:45:04
