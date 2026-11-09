@@ -25,7 +25,7 @@ To investigate the root cause, host-level telemetry streams (Sysmon logs and Win
   * `Image Path:` `C:\Program Files\VaultKeep\vkagent.exe`
   * `Target File Destination:` `E:\Backup\nightly\fs-full-0001.vkb`
 
-**KQL Triage Query Executed:***
+**KQL Triage Query Executed:**
   ```kql
   search "LAK-FS-02"
   ```
