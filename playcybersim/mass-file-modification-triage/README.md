@@ -78,4 +78,4 @@ Confirmed no user accounts were impacted or compromised. Closed out the alert in
 Bulk write operations from backup software frequently trip ransomware rules. To cut down on future false alarms and alert fatigue, I recommend adding an exclusion clause to the Mass File Modification rule threshold with these exact parameters:
 * **Target Process:** `C:\Program Files\VaultKeep\vkagent.exe`
 * **Service Account:** `svc_backup`
-* **Scope:** Host `LAK-FS-02` during the scheduled 19:00-22:00 change window (
+* **Scope:** Host `LAK-FS-02` during the scheduled 19:00-22:00 change window (`CHG-3107`).
