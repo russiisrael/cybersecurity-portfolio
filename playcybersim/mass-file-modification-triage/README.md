@@ -65,7 +65,7 @@ By running the broad asset lookup, the following telemetry events were aggregate
 
 ### 2. Analytical Conclusion
 * **Disposition:** Benign Positive / False Alarm.
-* **Summary:** High-volume disk I/O was confirmed as a legitimate, scheduled backup job running under the authorized `svc_backup` service account account context. No active network or host compromise was detected. No MITRE ATT&CK mappings apply.
+* **Summary:** High-volume disk I/O was confirmed as a legitimate, scheduled backup job running under the authorized `svc_backup` service account context. No active network or host compromise was detected. No MITRE ATT&CK mappings apply.
 
 ---
 
