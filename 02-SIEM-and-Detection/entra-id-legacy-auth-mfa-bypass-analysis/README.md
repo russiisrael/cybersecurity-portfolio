@@ -28,7 +28,6 @@ source="SignInLogs.json"
 | spath path=value{} output=signin
 | mvexpand signin
 | spath input=signin
-| where 'status.errorCode'=0 AND clientAppUsed="Other clients"
 | table createdDateTime, userPrincipalName, ipAddress, location.countryOrRegion, clientAppUsed, appDisplayName, status.errorCode, riskLevelDuringSignIn
 | sort createdDateTime
 ```
@@ -64,8 +63,8 @@ source="SignInLogs.json"
 | spath path=value{} output=signin
 | mvexpand signin
 | spath input=signin
-| where 'status.errorCode'=0 AND isnotnull(clientAppUsed) AND clientAppUsed!="Browser" AND clientAppUsed!="Mobile Apps and Desktop clients"
-| table createdDateTime, userPrincipalName, ipAddress, location.countryOrRegion, appDisplayName, clientAppUsed, riskLevelDuringSignIn
+| where 'status.errorCode'=0 AND clientAppUsed="Other clients"
+| table createdDateTime, userPrincipalName, ipAddress, location.countryOrRegion, clientAppUsed, appDisplayName, status.errorCode, riskLevelDuringSignIn
 | sort createdDateTime
 ```
 
