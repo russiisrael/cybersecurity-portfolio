@@ -31,7 +31,7 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 
 | Folder | Focus Area | Featured Work |
 | :--- | :--- | :--- |
-| **[`01-SOC-Operations/`](./01-SOC-Operations)** | Tier 1/2 alert triage, false-positive disposition, and queue hygiene | [PlayCyberSim: Mass File Modification Triage](./01-SOC-Operations/playcybersim-mass-file-modification-triage/README.md) |
+| **[`01-SOC-Operations/`](./01-SOC-Operations)** | Tier 1/2 alert triage, security audit remediation, and system hardening | [Linux Server Hardening & Audit Remediation](./01-SOC-Operations/linux-server-hardening-audit-remediation/README.md) |
 | **[`02-SIEM-and-Detection/`](./02-SIEM-and-Detection)** | KQL & Splunk threat hunting, log ingestion, and detection rule tuning | *Migrating labs* |
 | **[`03-Incident-Response/`](./03-Incident-Response)** | Containment workflows, host artifact analysis, and timeline reconstruction | *Migrating labs* |
 | **[`04-Threat-Intelligence/`](./04-Threat-Intelligence)** | IoC enrichment, adversary profiling, and MITRE ATT&CK mapping | *Migrating labs* |
