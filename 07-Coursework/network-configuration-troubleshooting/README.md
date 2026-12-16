@@ -12,7 +12,7 @@ Diagnosed and resolved multi-host network misconfigurations across four Linux an
   * Production Subnet: `172.16.30.0/24` (Gateway: `172.16.30.250`)
 * **Target Systems:** `Fileshare` (`172.16.30.100`), `AD-Server` (`172.16.30.55`), `Prod-Joomla` (`172.16.10.100`), and `Workstation-Desk` (`172.16.20.60`)
 
-![Network Topology](images/01-network-topology.png)
+![Network Topology](01-network-topology.png.jpg)
 
 ---
 
