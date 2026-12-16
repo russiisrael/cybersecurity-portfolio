@@ -1,1 +1,45 @@
 # Russell Pires | Cybersecurity-Portfolio
+
+Welcome to my cybersecurity portfolio. This repository serves as a central hub for hands-on defensive security labs, incident triage write-ups, SIEM detection queries, and technical documentation developed through my academic studies, certification preparation, and self-study.
+
+**Current Role:** Service Desk Engineer (MSP Environment)  
+**Target Roles:** SOC Analyst | Security Analyst | Incident Responder  
+
+---
+
+### About Me
+* **Education:** B.S. in Information Technology Management & Cybersecurity — Indian River State College (IRSC)
+* **Certifications:**
+  * CompTIA Security+
+  * Microsoft Certified: Azure Fundamentals (AZ-900)
+  * Cybersecurity Certificate — University of South Florida (6-Month Bootcamp)
+* **Currently Pursuing:** Microsoft Certified: Security Operations Analyst Associate (**SC-200**)
+
+---
+
+### Core Tools & Technologies
+* **SIEM & XDR (SC-200 Stack):** `Microsoft Sentinel` `Microsoft Defender XDR` `Defender for Endpoint` `Defender for Identity` `Defender for Office 365` `Defender for Cloud` `Splunk`
+* **Query & Scripting:** `KQL (Kusto Query Language)` `PowerShell` `Bash` `SQL`
+* **Telemetry & Log Analysis:** `Sysmon` `Windows Security Event Logs` `Entra ID Audit & Sign-In Logs` `Wireshark`
+* **Hands-On Platforms:** `PlayCyberSim` `TryHackMe` `XP Cyber Range` `VirtualBox / VMware`
+
+---
+
+### Portfolio Directory
+
+| Folder | Focus Area | Featured Work |
+| :--- | :--- | :--- |
+| **[`01-SOC-Operations/`](./01-SOC-Operations)** | Tier 1/2 alert triage, false-positive disposition, and queue hygiene | [PlayCyberSim: Mass File Modification Triage](./01-SOC-Operations/playcybersim-mass-file-modification-triage/README.md) |
+| **[`02-SIEM-and-Detection/`](./02-SIEM-and-Detection)** | KQL & Splunk threat hunting, log ingestion, and detection rule tuning | *Migrating labs* |
+| **[`03-Incident-Response/`](./03-Incident-Response)** | Containment workflows, host artifact analysis, and timeline reconstruction | *Migrating labs* |
+| **[`04-Threat-Intelligence/`](./04-Threat-Intelligence)** | IoC enrichment, adversary profiling, and MITRE ATT&CK mapping | *Migrating labs* |
+| **[`05-Identity-and-Access-Management/`](./05-Identity-and-Access-Management)** | Authentication auditing, RBAC, Conditional Access, and Entra ID security | *Migrating labs* |
+| **[`06-Scripting-and-Automation/`](./06-Scripting-and-Automation)** | PowerShell and Bash scripts for log parsing and operational automation | *Migrating scripts* |
+| **[`07-Coursework/`](./07-Coursework)** | Academic labs, network routing, and multi-domain capstone projects | *Migrating projects* |
+| **[`08-Documentation-and-Reports/`](./08-Documentation-and-Reports)** | Risk assessments, security policies, SOPs, and executive reporting | *Migrating reports* |
+
+---
+
+### Connect
+* **LinkedIn:** [Add Your LinkedIn URL]
+* **Email:** risrael.cyber@gmail.com *(Optional — remove if you prefer LinkedIn-only contact)*
