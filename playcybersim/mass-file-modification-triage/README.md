@@ -8,16 +8,12 @@
 * **Assigned Severity:** False Alarm / Benign Positive
 * **Core Objective:** Investigate a Tier 1 escalation reporting a massive surge in file write operations to determine if the activity indicates active ransomware execution or authorized system behavior.
 
-![Platform](https://shields.io)
-![SIEM](https://shields.io)
-![Logs](https://shields.io)
-![OS](https://shields.io)
-![Skill](https://shields.io)
+**Tools & Telemetry:** `PlayCyberSim` `SIEM` `KQL` `Sysmon` `Windows Security Logs` `ITSM Audit Logs`
 
 ## Phase 1: Detection & Triage
 
 ### 1. Initial Escalation Analysis
-A Tier 1 analyst escalated an alert highlighting thousands of rapid file modifications occurring on the file server `LAK-FS-02` within a highly condensed timeframe. The initial operational concern was a high-velocity ransomware variant manipulating a massive amount of files.
+A Tier 1 analyst escalated an alert highlighting thousands of rapid file modifications occurring on the file server 'LAK-FS-02' within a highly condensed timeframe. The initial operational concern was a high-velocity ransomware variant manipulating a massive amount of files.
 
 ### 2. Telemetry and Evidence Gathering
 To investigate the root cause, host-level telemetry streams (Sysmon logs and Window Security events) were queried via the SIEM platform.
