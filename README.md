@@ -1,1 +1,1 @@
-# Russell Pires | cybersecurity-portfolio
+# Russell Pires | Cybersecurity-Portfolio
