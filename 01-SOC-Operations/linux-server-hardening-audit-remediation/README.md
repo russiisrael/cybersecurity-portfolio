@@ -9,7 +9,7 @@ After reviewing `Lynis` security audit logs (`audit.log`) on two Linux servers (
 * **Network Segment:** Internal LAN (`172.16.10.0/24` – `172.16.30.0/24`)
 * **Target Systems:**
   * `Fileshare` (`172.16.30.100`) — Internal Linux file server
-  * `Prod-Joomla` (`172.16.30.100`) — Production Linux web server running Joomla on Apache
+  * `Prod-Joomla` (`172.16.10.100`) — Production Linux web server running Joomla on Apache
 
 ![Network Topology](images/01-network-topology.png)
 
