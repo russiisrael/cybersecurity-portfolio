@@ -22,7 +22,7 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 ## Core Tools & Technologies
 * **SIEM & XDR (SC-200 Stack):** `Microsoft Sentinel` `Microsoft Defender XDR` `Defender for Endpoint` `Defender for Identity` `Defender for Office 365` `Defender for Cloud` `Splunk`
 * **Systems, Hardening & IAM:** `Active Directory` `Group Policy (GPMC)` `Entra ID` `Windows Server` `Linux`
-* **Networking & Traffic Control:** `TCP/IP & Subnetting` `nftables` `iptables` `iproute2` `netsh` `Wireshark`
+* **Networking & Traffic Control:** `TCP/IP & Subnetting` `iproute2` `netsh` `Wireshark`
 * **Query & Scripting:** `KQL (Kusto Query Language)` `SPL (Search Processing Language)` `PowerShell` `Bash`
 * **Telemetry & Log Analysis:** `Sysmon` `Windows Security Event Logs` `Entra ID Audit & Sign-In Logs` `Linux Process Accounting (acct)`
 * **Hands-On Platforms:** `XP Cyber Range` `PlayCyberSim` `TryHackMe` `Hack The Box`
