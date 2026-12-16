@@ -36,11 +36,11 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 | **[`01-SOC-Operations/`](./01-SOC-Operations)** | Tier 1/2 alert triage, security audit remediation, and system hardening | [Linux Server Hardening & Audit Remediation](./01-SOC-Operations/linux-server-hardening-audit-remediation/README.md) |
 | **[`02-SIEM-and-Detection/`](./02-SIEM-and-Detection)** | KQL & Splunk threat hunting, log ingestion, correlation, and custom detection rule tuning | [Splunk Entra ID Sign-In Log Analysis: Legacy Authentication MFA Bypass](./02-SIEM-and-Detection/entra-id-legacy-auth-mfa-bypass-analysis/README.md) |
 | **[`03-Incident-Response/`](./03-Incident-Response)** | Containment workflows, host/network forensics, artifact analysis, and timeline reconstruction | [Network Forensics: C2 Beaconing & Cleartext Exfiltration Analysis](./03-Incident-Response/network-forensics-c2-beacon-analysis/README.md) |
-| **[`04-Threat-Intelligence/`](./04-Threat-Intelligence)** | IoC enrichment, adversary profiling, and MITRE ATT&CK mapping | *Migrating labs* |
+| **[`04-Threat-Intelligence/`](./04-Threat-Intelligence)** | IoC enrichment, adversary profiling, and MITRE ATT&CK mapping | *In Progress* |
 | **[`05-Identity-and-Access-Management/`](./05-Identity-and-Access-Management)** | Authentication auditing, RBAC, Conditional Access, Entra ID security, AD administration, and Group Policy enforcement | [Active Directory Group Policy & Network Service Remediation](./05-Identity-and-Access-Management/active-directory-gpo-service-remediation/README.md) |
-| **[`06-Scripting-and-Automation/`](./06-Scripting-and-Automation)** | PowerShell and Bash scripts for log parsing and operational automation | *Migrating scripts* |
+| **[`06-Scripting-and-Automation/`](./06-Scripting-and-Automation)** | PowerShell and Bash scripts for log parsing and operational automation | *In Progress* |
 | **[`07-Coursework/`](./07-Coursework)** | Academic labs, network routing, and multi-domain capstone projects | [Enterprise Network Configuration & Connectivity Troubleshooting](./07-Coursework/network-configuration-troubleshooting/README.md) |
-| **[`08-Documentation-and-Reports/`](./08-Documentation-and-Reports)** | Risk assessments, security policies, SOPs, and executive reporting | *Migrating reports* |
+| **[`08-Documentation-and-Reports/`](./08-Documentation-and-Reports)** | Risk assessments, security policies, SOPs, and executive reporting | [External Penetration Test Simulation: Artemis Gas, Inc.](./08-Documentation-and-Reports/USF-Cybersecurity-Bootcamp-Capstone/) |
 
 ---
 
