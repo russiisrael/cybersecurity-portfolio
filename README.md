@@ -37,7 +37,7 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 | **[`04-Threat-Intelligence/`](./04-Threat-Intelligence)** | IoC enrichment, adversary profiling, and MITRE ATT&CK mapping | *Migrating labs* |
 | **[`05-Identity-and-Access-Management/`](./05-Identity-and-Access-Management)** | Authentication auditing, RBAC, Conditional Access, and Entra ID security | *Migrating labs* |
 | **[`06-Scripting-and-Automation/`](./06-Scripting-and-Automation)** | PowerShell and Bash scripts for log parsing and operational automation | *Migrating scripts* |
-| **[`07-Coursework/`](./07-Coursework)** | Academic labs, network routing, and multi-domain capstone projects | *Migrating projects* |
+| **[`07-Coursework/`](./07-Coursework)** | Academic labs, network routing, and multi-domain capstone projects | [Enterprise Network Configuration & Connectivity Troubleshooting](./07-Coursework/network-configuration-troubleshooting/README.md) |
 | **[`08-Documentation-and-Reports/`](./08-Documentation-and-Reports)** | Risk assessments, security policies, SOPs, and executive reporting | *Migrating reports* |
 
 ---
