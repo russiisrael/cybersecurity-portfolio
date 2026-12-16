@@ -5,6 +5,7 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 **Current Role:** Service Desk Engineer (MSP Environment)  
 **Target Roles:** SOC Analyst | Information Security Analyst | IAM Analyst | Cybersecurity Analyst
 
+**Portfolio Status:** Actively in progress — I am continuously migrating completed labs, school projects, and Microsoft SC-200 detection exercises into the sections below.
 ---
 
 ### About Me
