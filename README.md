@@ -3,7 +3,7 @@
 Welcome to my cybersecurity portfolio. This repository serves as a central hub for hands-on defensive security labs, incident triage write-ups, SIEM detection queries, and technical documentation developed through my academic studies, certification preparation, and self-study.
 
 **Current Role:** Service Desk Engineer (MSP Environment)  
-**Target Roles:** SOC Analyst | Security Analyst | Incident Responder  
+**Target Roles:** SOC Analyst | Information Security Analyst | IAM Analyst | Cybersecurity Analyst
 
 ---
 
@@ -19,9 +19,9 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 
 ### Core Tools & Technologies
 * **SIEM & XDR (SC-200 Stack):** `Microsoft Sentinel` `Microsoft Defender XDR` `Defender for Endpoint` `Defender for Identity` `Defender for Office 365` `Defender for Cloud` `Splunk`
-* **Query & Scripting:** `KQL (Kusto Query Language)` `PowerShell` `Bash` `SQL`
+* **Query & Scripting:** `KQL (Kusto Query Language)` `PowerShell` `Bash` `SPL (Search Processing Language)`
 * **Telemetry & Log Analysis:** `Sysmon` `Windows Security Event Logs` `Entra ID Audit & Sign-In Logs` `Wireshark`
-* **Hands-On Platforms:** `PlayCyberSim` `TryHackMe` `XP Cyber Range` `VirtualBox / VMware`
+* **Hands-On Platforms:** `PlayCyberSim` `TryHackMe` `XP Cyber Range` `Hack The Box`
 
 ---
 
