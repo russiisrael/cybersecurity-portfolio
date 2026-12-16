@@ -28,6 +28,7 @@ source="SignInLogs.json"
 | spath path=value{} output=signin
 | mvexpand signin
 | spath input=signin
+| where 'status.errorCode'=0 AND clientAppUsed="Other clients"
 | table createdDateTime, userPrincipalName, ipAddress, location.countryOrRegion, clientAppUsed, appDisplayName, status.errorCode, riskLevelDuringSignIn
 | sort createdDateTime
 ```
