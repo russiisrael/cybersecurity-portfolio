@@ -53,7 +53,7 @@ source="SignInLogs.json"
 
 ---
 
-## Detection Engineering & Remediation
+## Detection Query & Remediation Steps
 
 ### Splunk SPL Alert Rule
 To automatically surface successful legacy authentication sign-ins across ingested Entra ID logs, the baseline parsing query can be narrowed into an alert rule filtering for successful logins (`status.errorCode=0`) using non-modern client applications:
@@ -71,3 +71,7 @@ source="SignInLogs.json"
 ### Recommended Containment & Hardening
 * **Immediate Containment:** Revoke all active refresh tokens for `valeria.chavez@trilliumdynamics.net`, reset the account password, and audit Exchange Online mailbox rules/forwarding settings for unauthorized persistence.
 * **Preventive Control:** Enforce a **Microsoft Entra Conditional Access policy** blocking legacy authentication (`Other clients` and `Exchange ActiveSync`) tenant-wide so attackers cannot circumvent MFA with compromised credentials.
+
+## References
+* [Microsoft Learn — Microsoft Entra Authentication and Authorization Error Codes (https://learn.microsoft.com/en-us/entra/identity-platform/reference-error-codes)]
+* [Microsoft Learn - Conditional Access: Conditions (https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions)]
