@@ -1,4 +1,4 @@
-# Russell Pires | Cybersecurity-Portfolio
+# Russell Israel Pires | Cybersecurity-Portfolio
 
 Welcome to my cybersecurity portfolio. This repository serves as a central hub for hands-on defensive security labs, incident triage write-ups, SIEM detection queries, and technical documentation developed through my academic studies, certification preparation, and self-study.
 
