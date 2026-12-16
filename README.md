@@ -35,7 +35,7 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 | :--- | :--- | :--- |
 | **[`01-SOC-Operations/`](./01-SOC-Operations)** | Tier 1/2 alert triage, security audit remediation, and system hardening | [Linux Server Hardening & Audit Remediation](./01-SOC-Operations/linux-server-hardening-audit-remediation/README.md) |
 | **[`02-SIEM-and-Detection/`](./02-SIEM-and-Detection)** | KQL & Splunk threat hunting, log ingestion, and detection rule tuning | *Migrating labs* |
-| **[`03-Incident-Response/`](./03-Incident-Response)** | Containment workflows, host artifact analysis, and timeline reconstruction | *Migrating labs* |
+| **[`03-Incident-Response/`](./03-Incident-Response)** | Containment workflows, host/network forensics, artifact analysis, and timeline reconstruction | [Network Forensics: C2 Beaconing & Cleartext Exfiltration Analysis](./03-Incident-Response/network-forensics-c2-beacon-analysis/README.md) |
 | **[`04-Threat-Intelligence/`](./04-Threat-Intelligence)** | IoC enrichment, adversary profiling, and MITRE ATT&CK mapping | *Migrating labs* |
 | **[`05-Identity-and-Access-Management/`](./05-Identity-and-Access-Management)** | Authentication auditing, RBAC, Conditional Access, Entra ID security, AD administration, and Group Policy enforcement | [Active Directory Group Policy & Network Service Remediation](./05-Identity-and-Access-Management/active-directory-gpo-service-remediation/README.md) |
 | **[`06-Scripting-and-Automation/`](./06-Scripting-and-Automation)** | PowerShell and Bash scripts for log parsing and operational automation | *Migrating scripts* |
