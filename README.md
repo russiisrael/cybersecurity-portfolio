@@ -41,5 +41,5 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
 ---
 
 ### Connect
-* **LinkedIn:** [Add Your LinkedIn URL]
-* **Email:** risrael.cyber@gmail.com *(Optional — remove if you prefer LinkedIn-only contact)*
+* **LinkedIn:** https://www.linkedin.com/in/russell-pires/
+* **Email:** risrael.cyber@gmail.com
