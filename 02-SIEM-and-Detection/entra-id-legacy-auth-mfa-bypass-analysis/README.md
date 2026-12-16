@@ -6,7 +6,7 @@
 Ingested and analyzed exported Microsoft Entra ID sign-in logs (`SignInLogs.json`) in **Splunk Enterprise** to investigate an anomalous foreign sign-in alert for a user account (`valeria.chavez@trilliumdynamics.net`) at Trillium Dynamics with Multi-Factor Authentication (MFA) enabled. After ingesting the raw JSON export and structuring the nested `value{}` records into a readable Splunk table using `spath`, `mvexpand`, and `table`, I reconstructed the user's normal US-based login baseline, identified a failed login followed by a successful sign-in from Brazil (`91.132.155.110`), and confirmed that the attacker bypassed MFA using a legacy client protocol (`Other clients`) against Exchange Online.
 
 ## Environment & Scope
-* **Case ID:** `RH-2026-5569-LASS`
+* **Case ID:** `RH-2026-5569-LASS` | `Red Herrings`
 * **SIEM Platform:** Splunk Enterprise (Local Ingestion & SPL Analysis)
 * **Tenant / Target Account:** Trillium Dynamics (`valeria.chavez@trilliumdynamics.net`)
 * **Evidence File:** `cloud/azure/SignInLogs.json` (`5.9 KB`, 12 sign-in records)
