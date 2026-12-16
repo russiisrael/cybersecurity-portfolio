@@ -15,7 +15,7 @@ Welcome to my cybersecurity portfolio. This repository serves as a central hub f
   * CompTIA Security+
   * Microsoft Certified: Azure Fundamentals (AZ-900)
   * Cybersecurity Certificate — University of South Florida (6-Month Bootcamp)
-* **Currently Pursuing:** Microsoft Certified: Security Operations Analyst Associate (**SC-200**)
+* **Currently Pursuing:** Microsoft Certified: Security Operations Analyst Associate (**SC-200**) | Exploring M.S. in Cybersecurity programs
 
 ---
 
