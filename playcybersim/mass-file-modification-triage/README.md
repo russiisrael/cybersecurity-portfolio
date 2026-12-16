@@ -8,7 +8,7 @@
 * **Assigned Severity:** False Alarm / Benign Positive
 * **Core Objective:** Investigate a Tier 1 escalation reporting a massive surge in file write operations to determine if the activity indicates active ransomware execution or authorized system behavior.
 
-**Tools & Telemetry:** `PlayCyberSim` `SIEM` `KQL` `Sysmon` `Windows Security Logs` `ITSM Audit Logs`
+ **Tools & Telemetry:** `PlayCyberSim` `SIEM` `KQL` `Sysmon` `Windows Security Logs` `ITSM Audit Logs`
 
 ## Phase 1: Detection & Triage
 
