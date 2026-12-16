@@ -1,4 +1,4 @@
-# Entra ID Sign-In Log Analysis: Legacy Authentication MFA Bypass
+# Splunk Entra ID Sign-In Log Analysis: Legacy Authentication MFA Bypass
 
 **Tools & Technologies:** `Splunk Enterprise` `SPL (Search Processing Language)` `Microsoft Entra ID (Azure AD)` `SignInLogs (JSON)` `Conditional Access` `PowerShell`
 
