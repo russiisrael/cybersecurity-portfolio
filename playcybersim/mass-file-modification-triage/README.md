@@ -8,6 +8,12 @@
 * **Assigned Severity:** False Alarm / Benign Positive
 * **Core Objective:** Investigate a Tier 1 escalation reporting a massive surge in file write operations to determine if the activity indicates active ransomware execution or authorized system behavior.
 
+![Platform](https://shields.io)
+![SIEM](https://shields.io)
+![Logs](https://shields.io)
+![OS](https://shields.io)
+![Skill](https://shields.io)
+
 ## Phase 1: Detection & Triage
 
 ### 1. Initial Escalation Analysis
