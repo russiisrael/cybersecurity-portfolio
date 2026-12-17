@@ -6,7 +6,7 @@ This repository is a collection of my hands-on defensive security labs, incident
 **Target Roles:** SOC Analyst | Cybersecurity Analyst | IAM Analyst | System Administrator
 
 
->**Portfolio Status:** Work in progress — I'm actively organizing and uploading completed labs, school projects, and SC-200 detection exercises into the folders below.
+>**Portfolio Status:** In progress — I am currently organizing and uploading completed coursework, SC-200 detection exercises, and past labs into the sections below, and I will continue adding new lab work as it is completed.
 ---
 
 ### About Me
