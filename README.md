@@ -1,12 +1,12 @@
 # Russell Israel Pires | Cybersecurity-Portfolio
 
-Welcome to my cybersecurity portfolio. This repository serves as a central hub for hands-on defensive security labs, incident triage write-ups, SIEM detection queries, and technical documentation developed through my academic studies, certification preparation, and self-study.
+This repository is a collection of my hands-on defensive security labs, incident triage write-ups, SIEM detection queries, and technical documentation. Most of the work here comes from my coursework, certification prep, and home lab testing.
 
 **Current Role:** Service Desk Engineer (MSP Environment)  
 **Target Roles:** SOC Analyst | Cybersecurity Analyst | IAM Analyst | System Administrator
 
 
->**Portfolio Status:** Actively in progress — I am continuously migrating completed labs, school projects, and Microsoft SC-200 detection exercises into the sections below.
+>**Portfolio Status:** Work in progress — I'm actively organizing and uploading completed labs, school projects, and SC-200 detection exercises into the folders below.
 ---
 
 ### About Me
