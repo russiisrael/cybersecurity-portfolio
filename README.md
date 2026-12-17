@@ -21,7 +21,7 @@ This repository is a collection of my hands-on defensive security labs, incident
 
 ## Core Tools & Technologies
 * **SIEM & XDR (SC-200 Stack):** `Microsoft Sentinel` `Microsoft Defender XDR` `Defender for Endpoint` `Defender for Identity` `Defender for Office 365` `Defender for Cloud` `Splunk`
-* **Systems, Hardening & IAM:** `Active Directory` `Group Policy (GPMC)` `Entra ID` `Conditional Access` `Windows Server` `Linux`
+* **System Hardening & IAM:** `Active Directory` `Group Policy (GPMC)` `Entra ID` `Conditional Access` `Windows Server` `Linux`
 * **Vulnerability Assessment & Testing:** `Nmap` `OpenVAS` `Burp Suite` `Nikto` `SQLMap` `Lynis` `Metasploit` `CVSS v3`
 * **Networking & Traffic Control:** `TCP/IP & Subnetting` `iproute2` `netsh` `Wireshark`
 * **Query & Scripting:** `KQL (Kusto Query Language)` `SPL (Search Processing Language)` `PowerShell` `Bash`
