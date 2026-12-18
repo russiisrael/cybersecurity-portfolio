@@ -1,1 +1,1 @@
-Log analysis, KQL/Splunk threat hunting queries, and detection rule tuning labs.
+Log analysis, KQL & Splunk threat hunting, event correlation, and detection rule tuning
