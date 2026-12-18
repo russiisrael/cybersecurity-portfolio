@@ -1,1 +1,1 @@
-Authentication log auditing, role-based access control (RBAC), privilege escalation analysis, and cloud identity security labs.
+Sign-in auditing, RBAC, Entra ID Conditional Access, Active Directory administration, and Group Policy
