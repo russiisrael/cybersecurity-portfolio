@@ -1,1 +1,1 @@
-Tier 1/Tier 2 alert triage, false-positive analysis, endpoint investigation, and SIEM queue labs.
+Tier 1/2 alert triage, security audit remediation, and system hardening
