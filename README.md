@@ -40,7 +40,7 @@ This repository is a collection of my hands-on defensive security labs, incident
 | **[`04-Threat-Intelligence-and-Vulnerability-Management/`](./04-Threat-Intelligence-and-Vulnerability-Management)** | Vulnerability scanning, CVE/CVSS risk prioritization, IoC enrichment, and MITRE ATT&CK mapping | [Internal Network Vulnerability Assessment with OpenVAS](./04-Threat-Intelligence-and-Vulnerability-Management/openvas-vulnerability-assessment/README.md) |
 | **[`05-Identity-and-Access-Management/`](./05-Identity-and-Access-Management)** | Sign-in auditing, RBAC, Entra ID Conditional Access, Active Directory administration, and Group Policy | [Active Directory Group Policy & Network Service Remediation](./05-Identity-and-Access-Management/active-directory-gpo-service-remediation/README.md) |
 | **[`06-Scripting-and-Automation/`](./06-Scripting-and-Automation)** | PowerShell and Bash scripts for log parsing and operational automation | *In Progress* |
-| **[`07-Coursework/`](./07-Coursework)** | Academic labs, network routing, and multi-domain capstone projects | [Enterprise Network Configuration & Connectivity Troubleshooting](./07-Coursework/network-configuration-troubleshooting/README.md) |
+| **[`07-Coursework/`](./07-Coursework)** | Cross-domain labs, network routing, system administration, and capstone coursework | [Enterprise Network Configuration & Connectivity Troubleshooting](./07-Coursework/network-configuration-troubleshooting/README.md) |
 | **[`08-Documentation-and-Reports/`](./08-Documentation-and-Reports)** | Risk assessments, security policies, SOPs, and executive reporting | [External Penetration Test Simulation: Artemis Gas, Inc.](./08-Documentation-and-Reports/USF-Cybersecurity-Bootcamp-Capstone-Artemis-PenTest/) |
 
 ---
