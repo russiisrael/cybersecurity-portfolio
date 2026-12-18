@@ -18,13 +18,13 @@ For this lab, I captured and analyzed live network traffic in Wireshark on a Kal
 
 ## Investigation Steps
 
-### 1. UDP Service Discovery & Baseline Capture (`192.168.10.10` / `192.168.10.25`)
+### 1. UDP Service Discovery & Live Capture (`192.168.10.10` / `192.168.10.25`)
 * Started a live packet capture on the `eth0` interface while browsing `neverssl.com` to generate unencrypted web traffic.
 * Ran a fast UDP scan (`sudo nmap -sU 192.168.10.10 -F`) against the local server, confirming active services on `53/udp` (DNS), `88/udp` (Kerberos), `123/udp` (NTP), and `137/udp` (NetBIOS-NS).
 
 ![02 - UDP Scan and Wireshark Capture](images/02-udp-scan-capture.png)
 
-### 2. Display Filtering & Hex/ASCII Payload Inspection (`192.168.10.25`)
+### 2. Filtering Traffic & Reading Raw Packet Bytes (`192.168.10.25`)
 * **Finding / Objective:** Isolate unencrypted HTTP traffic and extended TCP headers from background subnet noise to inspect raw application payloads.
 * **Action Taken:**
   * Applied targeted display filters including `http and ip.src == 192.168.10.25`, `tcp.hdr_len > 35 or ntp`, and `tcp.flags.push == 1 and tcp.port == 80`.
@@ -32,7 +32,7 @@ For this lab, I captured and analyzed live network traffic in Wireshark on a Kal
 
 ![03 - HTTP Hex and ASCII Inspection](images/03-http-hex-inspection.png)
 
-### 3. TCP Stream Reconstruction & Netcat Shell Capture (`192.168.10.25` / `192.168.10.31`)
+### 3. Reconstructing TCP Streams & Capturing a Netcat Shell (`192.168.10.25` / `192.168.10.31`)
 * **Finding / Objective:** Reassemble fragmented web sessions and capture unauthorized cleartext shell traffic over a non-standard port.
 * **Action Taken:**
   * Filtered for `tcp contains "info.cern.ch"` (`188.184.67.127`) and used **Follow > TCP Stream** (`tcp.stream eq 25`) to reconstruct the full Apache HTTP response and HTML source.
