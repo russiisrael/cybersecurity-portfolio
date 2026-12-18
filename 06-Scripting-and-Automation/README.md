@@ -1,1 +1,1 @@
-PowerShell, Python, and Bash scripts built for log parsing, system administration, and repetitive triage automation.
+PowerShell and Bash scripts for log parsing and operational automation
