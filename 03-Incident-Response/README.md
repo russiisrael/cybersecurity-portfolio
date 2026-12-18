@@ -1,1 +1,1 @@
-Containment workflows, host-level artifact analysis, timeline reconstruction, and post-incident remediation labs.
+Containment workflows, host/network forensics, artifact analysis, and incident timelines
